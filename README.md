@@ -36,8 +36,6 @@ This project was created to simplify photo organization by eliminating duplicate
 
 Python
 
-[Add any libraries or frameworks used here]
-
 📦 Output
 
 The program generates a ZIP file containing a cleaned collection of photos with duplicates removed.
